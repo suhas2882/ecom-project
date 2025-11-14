@@ -1,0 +1,92 @@
+[
+  {
+    "product_id": 1,
+    "product_name": "ZQLND",
+    "category": "Clothing",
+    "price": 231
+  },
+  {
+    "product_id": 2,
+    "product_name": "IPFFB",
+    "category": "Electronics",
+    "price": 568
+  },
+  {
+    "product_id": 3,
+    "product_name": "BAINH",
+    "category": "Books",
+    "price": 538
+  },
+  {
+    "product_id": 4,
+    "product_name": "OSWOG",
+    "category": "Books",
+    "price": 1753
+  },
+  {
+    "product_id": 5,
+    "product_name": "KCRJK",
+    "category": "Electronics",
+    "price": 1479
+  },
+  {
+    "product_id": 6,
+    "product_name": "QQBSU",
+    "category": "Electronics",
+    "price": 609
+  },
+  {
+    "product_id": 7,
+    "product_name": "ENDEM",
+    "category": "Electronics",
+    "price": 1007
+  },
+  {
+    "product_id": 8,
+    "product_name": "VWCQO",
+    "category": "Electronics",
+    "price": 291
+  },
+  {
+    "product_id": 9,
+    "product_name": "YWEMF",
+    "category": "Books",
+    "price": 1948
+  },
+  {
+    "product_id": 10,
+    "product_name": "BJZGU",
+    "category": "Books",
+    "price": 684
+  },
+  {
+    "product_id": 11,
+    "product_name": "KYZOS",
+    "category": "Clothing",
+    "price": 488
+  },
+  {
+    "product_id": 12,
+    "product_name": "HZPOT",
+    "category": "Electronics",
+    "price": 202
+  },
+  {
+    "product_id": 13,
+    "product_name": "PNWEY",
+    "category": "Electronics",
+    "price": 1843
+  },
+  {
+    "product_id": 14,
+    "product_name": "EPRGD",
+    "category": "Toys",
+    "price": 604
+  },
+  {
+    "product_id": 15,
+    "product_name": "PBCRO",
+    "category": "Home",
+    "price": 634
+  }
+]

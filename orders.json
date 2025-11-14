@@ -1,0 +1,302 @@
+[
+  {
+    "order_id": 1,
+    "user_id": 7,
+    "order_date": "2024-12-07"
+  },
+  {
+    "order_id": 2,
+    "user_id": 11,
+    "order_date": "2025-10-08"
+  },
+  {
+    "order_id": 3,
+    "user_id": 19,
+    "order_date": "2025-09-24"
+  },
+  {
+    "order_id": 4,
+    "user_id": 17,
+    "order_date": "2025-07-02"
+  },
+  {
+    "order_id": 5,
+    "user_id": 12,
+    "order_date": "2025-06-22"
+  },
+  {
+    "order_id": 6,
+    "user_id": 20,
+    "order_date": "2024-12-15"
+  },
+  {
+    "order_id": 7,
+    "user_id": 10,
+    "order_date": "2024-12-10"
+  },
+  {
+    "order_id": 8,
+    "user_id": 9,
+    "order_date": "2025-09-16"
+  },
+  {
+    "order_id": 9,
+    "user_id": 5,
+    "order_date": "2025-06-28"
+  },
+  {
+    "order_id": 10,
+    "user_id": 17,
+    "order_date": "2025-03-09"
+  },
+  {
+    "order_id": 11,
+    "user_id": 2,
+    "order_date": "2025-11-13"
+  },
+  {
+    "order_id": 12,
+    "user_id": 18,
+    "order_date": "2024-11-18"
+  },
+  {
+    "order_id": 13,
+    "user_id": 19,
+    "order_date": "2025-02-05"
+  },
+  {
+    "order_id": 14,
+    "user_id": 12,
+    "order_date": "2025-10-25"
+  },
+  {
+    "order_id": 15,
+    "user_id": 14,
+    "order_date": "2025-01-01"
+  },
+  {
+    "order_id": 16,
+    "user_id": 14,
+    "order_date": "2025-11-02"
+  },
+  {
+    "order_id": 17,
+    "user_id": 9,
+    "order_date": "2025-08-25"
+  },
+  {
+    "order_id": 18,
+    "user_id": 16,
+    "order_date": "2025-07-24"
+  },
+  {
+    "order_id": 19,
+    "user_id": 8,
+    "order_date": "2025-07-23"
+  },
+  {
+    "order_id": 20,
+    "user_id": 13,
+    "order_date": "2025-05-30"
+  },
+  {
+    "order_id": 21,
+    "user_id": 13,
+    "order_date": "2024-12-02"
+  },
+  {
+    "order_id": 22,
+    "user_id": 2,
+    "order_date": "2025-09-20"
+  },
+  {
+    "order_id": 23,
+    "user_id": 13,
+    "order_date": "2025-01-23"
+  },
+  {
+    "order_id": 24,
+    "user_id": 17,
+    "order_date": "2025-02-12"
+  },
+  {
+    "order_id": 25,
+    "user_id": 20,
+    "order_date": "2025-06-07"
+  },
+  {
+    "order_id": 26,
+    "user_id": 17,
+    "order_date": "2025-06-09"
+  },
+  {
+    "order_id": 27,
+    "user_id": 22,
+    "order_date": "2025-05-04"
+  },
+  {
+    "order_id": 28,
+    "user_id": 18,
+    "order_date": "2025-11-14"
+  },
+  {
+    "order_id": 29,
+    "user_id": 15,
+    "order_date": "2025-04-02"
+  },
+  {
+    "order_id": 30,
+    "user_id": 22,
+    "order_date": "2024-12-25"
+  },
+  {
+    "order_id": 31,
+    "user_id": 7,
+    "order_date": "2025-08-31"
+  },
+  {
+    "order_id": 32,
+    "user_id": 16,
+    "order_date": "2025-01-06"
+  },
+  {
+    "order_id": 33,
+    "user_id": 21,
+    "order_date": "2025-01-24"
+  },
+  {
+    "order_id": 34,
+    "user_id": 13,
+    "order_date": "2025-07-13"
+  },
+  {
+    "order_id": 35,
+    "user_id": 25,
+    "order_date": "2025-04-11"
+  },
+  {
+    "order_id": 36,
+    "user_id": 2,
+    "order_date": "2025-02-02"
+  },
+  {
+    "order_id": 37,
+    "user_id": 5,
+    "order_date": "2025-03-22"
+  },
+  {
+    "order_id": 38,
+    "user_id": 15,
+    "order_date": "2025-08-25"
+  },
+  {
+    "order_id": 39,
+    "user_id": 9,
+    "order_date": "2025-04-03"
+  },
+  {
+    "order_id": 40,
+    "user_id": 8,
+    "order_date": "2025-06-28"
+  },
+  {
+    "order_id": 41,
+    "user_id": 13,
+    "order_date": "2024-11-24"
+  },
+  {
+    "order_id": 42,
+    "user_id": 14,
+    "order_date": "2025-05-29"
+  },
+  {
+    "order_id": 43,
+    "user_id": 13,
+    "order_date": "2025-03-15"
+  },
+  {
+    "order_id": 44,
+    "user_id": 25,
+    "order_date": "2025-04-29"
+  },
+  {
+    "order_id": 45,
+    "user_id": 9,
+    "order_date": "2025-04-05"
+  },
+  {
+    "order_id": 46,
+    "user_id": 20,
+    "order_date": "2025-02-14"
+  },
+  {
+    "order_id": 47,
+    "user_id": 19,
+    "order_date": "2025-01-30"
+  },
+  {
+    "order_id": 48,
+    "user_id": 5,
+    "order_date": "2025-03-23"
+  },
+  {
+    "order_id": 49,
+    "user_id": 7,
+    "order_date": "2025-03-27"
+  },
+  {
+    "order_id": 50,
+    "user_id": 3,
+    "order_date": "2025-03-19"
+  },
+  {
+    "order_id": 51,
+    "user_id": 2,
+    "order_date": "2025-05-19"
+  },
+  {
+    "order_id": 52,
+    "user_id": 8,
+    "order_date": "2025-08-04"
+  },
+  {
+    "order_id": 53,
+    "user_id": 8,
+    "order_date": "2025-09-11"
+  },
+  {
+    "order_id": 54,
+    "user_id": 20,
+    "order_date": "2025-01-08"
+  },
+  {
+    "order_id": 55,
+    "user_id": 10,
+    "order_date": "2025-09-20"
+  },
+  {
+    "order_id": 56,
+    "user_id": 19,
+    "order_date": "2024-12-03"
+  },
+  {
+    "order_id": 57,
+    "user_id": 22,
+    "order_date": "2025-01-11"
+  },
+  {
+    "order_id": 58,
+    "user_id": 2,
+    "order_date": "2025-05-21"
+  },
+  {
+    "order_id": 59,
+    "user_id": 4,
+    "order_date": "2025-04-07"
+  },
+  {
+    "order_id": 60,
+    "user_id": 24,
+    "order_date": "2025-02-20"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "review_id": 1,
+    "product_id": 14,
+    "user_id": 24,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-06-30"
+  },
+  {
+    "review_id": 2,
+    "product_id": 6,
+    "user_id": 8,
+    "rating": 1,
+    "text": "Not satisfied",
+    "review_date": "2025-06-25"
+  },
+  {
+    "review_id": 3,
+    "product_id": 15,
+    "user_id": 15,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-03-22"
+  },
+  {
+    "review_id": 4,
+    "product_id": 10,
+    "user_id": 20,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-05-26"
+  },
+  {
+    "review_id": 5,
+    "product_id": 1,
+    "user_id": 16,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-08-13"
+  },
+  {
+    "review_id": 6,
+    "product_id": 8,
+    "user_id": 7,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-07-05"
+  },
+  {
+    "review_id": 7,
+    "product_id": 6,
+    "user_id": 9,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2024-11-20"
+  },
+  {
+    "review_id": 8,
+    "product_id": 15,
+    "user_id": 9,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-11-09"
+  },
+  {
+    "review_id": 9,
+    "product_id": 9,
+    "user_id": 7,
+    "rating": 1,
+    "text": "Not satisfied",
+    "review_date": "2025-07-14"
+  },
+  {
+    "review_id": 10,
+    "product_id": 12,
+    "user_id": 14,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-02-03"
+  },
+  {
+    "review_id": 11,
+    "product_id": 13,
+    "user_id": 8,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2024-12-19"
+  },
+  {
+    "review_id": 12,
+    "product_id": 12,
+    "user_id": 16,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-11-06"
+  },
+  {
+    "review_id": 13,
+    "product_id": 2,
+    "user_id": 10,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-04-21"
+  },
+  {
+    "review_id": 14,
+    "product_id": 12,
+    "user_id": 8,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2024-12-10"
+  },
+  {
+    "review_id": 15,
+    "product_id": 10,
+    "user_id": 12,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-02-04"
+  },
+  {
+    "review_id": 16,
+    "product_id": 9,
+    "user_id": 12,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-02-06"
+  },
+  {
+    "review_id": 17,
+    "product_id": 6,
+    "user_id": 12,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-06-29"
+  },
+  {
+    "review_id": 18,
+    "product_id": 5,
+    "user_id": 9,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-09-14"
+  },
+  {
+    "review_id": 19,
+    "product_id": 12,
+    "user_id": 7,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-09-14"
+  },
+  {
+    "review_id": 20,
+    "product_id": 12,
+    "user_id": 18,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-08-08"
+  },
+  {
+    "review_id": 21,
+    "product_id": 4,
+    "user_id": 24,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-06-26"
+  },
+  {
+    "review_id": 22,
+    "product_id": 12,
+    "user_id": 19,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-01-13"
+  },
+  {
+    "review_id": 23,
+    "product_id": 5,
+    "user_id": 4,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-06-16"
+  },
+  {
+    "review_id": 24,
+    "product_id": 4,
+    "user_id": 12,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2025-06-13"
+  },
+  {
+    "review_id": 25,
+    "product_id": 1,
+    "user_id": 23,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-09-11"
+  },
+  {
+    "review_id": 26,
+    "product_id": 5,
+    "user_id": 2,
+    "rating": 1,
+    "text": "Not satisfied",
+    "review_date": "2025-02-04"
+  },
+  {
+    "review_id": 27,
+    "product_id": 5,
+    "user_id": 23,
+    "rating": 2,
+    "text": "Not satisfied",
+    "review_date": "2024-12-23"
+  },
+  {
+    "review_id": 28,
+    "product_id": 14,
+    "user_id": 25,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-09-23"
+  },
+  {
+    "review_id": 29,
+    "product_id": 14,
+    "user_id": 1,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-06-22"
+  },
+  {
+    "review_id": 30,
+    "product_id": 8,
+    "user_id": 16,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-05-24"
+  },
+  {
+    "review_id": 31,
+    "product_id": 3,
+    "user_id": 2,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-03-15"
+  },
+  {
+    "review_id": 32,
+    "product_id": 2,
+    "user_id": 3,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-03-08"
+  },
+  {
+    "review_id": 33,
+    "product_id": 2,
+    "user_id": 19,
+    "rating": 1,
+    "text": "Not satisfied",
+    "review_date": "2025-08-29"
+  },
+  {
+    "review_id": 34,
+    "product_id": 3,
+    "user_id": 19,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-10-02"
+  },
+  {
+    "review_id": 35,
+    "product_id": 4,
+    "user_id": 4,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-04-15"
+  },
+  {
+    "review_id": 36,
+    "product_id": 10,
+    "user_id": 20,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-07-22"
+  },
+  {
+    "review_id": 37,
+    "product_id": 13,
+    "user_id": 17,
+    "rating": 4,
+    "text": "Good product",
+    "review_date": "2025-03-29"
+  },
+  {
+    "review_id": 38,
+    "product_id": 15,
+    "user_id": 15,
+    "rating": 3,
+    "text": "Average",
+    "review_date": "2025-01-17"
+  },
+  {
+    "review_id": 39,
+    "product_id": 7,
+    "user_id": 10,
+    "rating": 5,
+    "text": "Good product",
+    "review_date": "2025-01-01"
+  },
+  {
+    "review_id": 40,
+    "product_id": 1,
+    "user_id": 20,
+    "rating": 1,
+    "text": "Not satisfied",
+    "review_date": "2025-07-31"
+  }
+]
